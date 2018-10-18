@@ -2,17 +2,17 @@ Hier der Javacode zur Aufgabe 4
 ```java
 public class Konto {
     private String bezeichnung;
-    private LinkedList<Kunde> ziehungsberechtigte;
+    private List<Kunde> ziehungsberechtigte;
 
     public GeldBetrag saldo(){};
     public void einzahlen(GeldBetrag eingezahlterBetrag){};
 }
 
 public abstract class Kunde {
-    private LinkedList<Konto> kontos;
+    private List<Konto> kontos;
 }
 
-public class Geschäftskunde extends Kunde {
+public class Geschaeftskunde extends Kunde {
     private String firmenname;
     private Adresse domizilAdresse;
 }
@@ -28,7 +28,7 @@ public class Adresse {
     private int hausnummer;
     private String plz;
     private String ort;
-    private LinkedList<Geschäftskunde> geschäftskunden;
-    private LinkedList<Privatkunde> privatkunden;
+    private List<Geschaeftskunde> geschaeftskunden;
+    private List<Privatkunde> privatkunden;
 }
 ```

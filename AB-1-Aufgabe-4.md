@@ -1,4 +1,4 @@
-Hier der Javacode zur Aufgabe 4
+Hier der Javacode zur Aufgabe 4 und die dazugehörige Issue: https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/1
 ```java
 public class Konto {
     private String bezeichnung;

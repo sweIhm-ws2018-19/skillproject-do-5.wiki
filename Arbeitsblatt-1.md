@@ -1,5 +1,5 @@
-Hier der Javacode zur Aufgabe 4 und die dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/1): 
-
+**Aufgabe 4:** <br>
+Hier der Javacode
 ```java
 public class Konto {
     private String bezeichnung;
@@ -33,3 +33,9 @@ public class Adresse {
     private List<Privatkunde> privatkunden;
 }
 ```
+Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/1)
+___
+**Aufgabe 5:** <br>
+<br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Uebungsblatt%201/Objektdiagramm_Aufgabe5.jpg) <br>
+Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/2)

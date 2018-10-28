@@ -23,5 +23,5 @@ ___
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/8)
 ___
 **Aufgabe 9** <br>
-![](asd)<br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Uebungsblatt%202/Aufgabe9.jpg)<br>
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/9)

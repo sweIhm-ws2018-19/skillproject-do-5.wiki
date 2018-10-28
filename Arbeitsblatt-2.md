@@ -11,7 +11,7 @@ ___
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/5)
 ___
 **Aufgabe 6** <br>
-![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Uebungsblatt%202/Aufgabe9.jpg)<br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Uebungsblatt%202/Aufgabe6.jpg)<br>
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/6)
 ___
 **Aufgabe 7** <br>

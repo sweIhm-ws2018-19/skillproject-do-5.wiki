@@ -23,5 +23,5 @@ ___
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/8)
 ___
 **Aufgabe 9** <br>
-![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-5/master/Uebungsblatt%202/Vermittlung%20von%20Mitfahrgelegenheiten.jpg)
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-5/master/Uebungsblatt%202/Sequenzdiagramm%20Dok1%20drucken.jpg)
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/9)

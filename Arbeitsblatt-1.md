@@ -37,5 +37,5 @@ Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issu
 ___
 **Aufgabe 5:** <br>
 <br>
-![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Uebungsblatt%201/Objektdiagramm_Aufgabe5.jpg) <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/UML/Uebungsblatt%201/Objektdiagramm_Aufgabe5.jpg) <br>
 Dazugehörige [Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-5/issues/2)

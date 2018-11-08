@@ -9,7 +9,8 @@ Mögliche sidefeatures sind:
 * Getränkefakten
 * Pegelhistory
 ## Table of Contents
-1. [User Storys](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/User-Storys)
+1. [Skill-Prototyp]()
+2. [User Storys](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/User-Storys)
 ---
 ## UML-Abgaben
 1. [Aufgabenblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Arbeitsblatt-1)

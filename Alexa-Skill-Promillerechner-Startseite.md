@@ -1,5 +1,6 @@
 # Promillerechner der Gruppe Do-5 <a name="introduction"></a>
-Promillerechner mit Profilfunktion, dem man über den Abend hinweg mitteilen kann, was man getrunken hat. Bei Abfrage wird einem den momentanen Promillewert berechnet. <br\>
+Promillerechner mit Profilfunktion, dem man über den Abend hinweg mitteilen kann, was man getrunken hat. Bei Abfrage wird einem den momentanen Promillewert berechnet.
+
 Mögliche sidefeatures sind:
 * Alkoholpegelwarnung
 * Leaderboards

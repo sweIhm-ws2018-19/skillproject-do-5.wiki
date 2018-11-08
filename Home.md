@@ -8,6 +8,7 @@ Mögliche sidefeatures sind:
 * Pegelinformationen
 * Getränkefakten
 * Pegelhistory
+---
 ## Table of Contents
 1. [Skill-Prototyp]()
 2. [User Storys](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/User-Storys)

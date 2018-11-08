@@ -1,5 +1,12 @@
 # Promillerechner der Gruppe Do-5 <a name="introduction"></a>
-Hier befinden sich alle Abgaben
+Promillerechner mit Profilfunktion, dem man über den Abend hinweg mitteilen kann, was man getrunken hat. Bei Abfrage wird einem den momentanen Promillewert berechnet. <br\>
+Mögliche sidefeatures sind:
+* Alkoholpegelwarnung
+* Leaderboards
+* Arbeitserinnerung
+* Pegelinformationen
+* Getränkeinformation
+* Pegelhistory
 ## Table of Contents
 1. [User Storys](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/User-Storys)
 ---

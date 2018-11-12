@@ -6,6 +6,3 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 ## Anwendungsfalldiagramm
 [to add]
 ---
-## UML-Abgaben
-1. [Aufgabenblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Arbeitsblatt-1)
-2. [Aufgabenblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Arbeitsblatt-2)

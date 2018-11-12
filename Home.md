@@ -5,4 +5,5 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 [to add]
 ## Anwendungsfalldiagramm
 [to add]
+
 ---

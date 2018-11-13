@@ -1,11 +1,11 @@
 | Name| Profil erstellen|
 | --- | --- |
-| Kurzbeschreibung|Der Nutzer teilt dem Skill seinen Namen mit, als Profilname, sowie Werte die zur Berechnung des Promillewerts wichtig sind (z.B. Gewicht, Alter, Geschlecht). Der Nutzer sagt z.B  ‚Mein Name ist Ben.‘ Alexa antwortet Wie alt bist du?‘ Der Nutzer sagt ‚22‘. Der Ausstausch geht der Skill alle nötigen Informationen hat. |
+| Kurzbeschreibung|Der Nutzer teilt dem Skill seinen Namen mit, welcher der Profilname wird, außerdem die Werte die zur Berechnung des Promillewerts wichtig sind (z.B. Gewicht, Alter, Geschlecht). Der Nutzer sagt z.B  'Mein Name ist Ben'. Alexa antwortet 'Wie alt bist du?' Der Nutzer sagt '22'. Der Ausstausch geht bis der Skill alle nötigen Informationen hat. |
 |Akteure |User|
-|Auslöser |Der Nutzer sagt dem Skill, dass er ein Profil anlegen möchte. Der Nutzer sagt z.B ‚Ich möchte ein Profil anlegen‘. |
+|Auslöser |Der Nutzer sagt dem Skill, dass er ein Profil anlegen möchte. Der Nutzer sagt z.B 'Ich möchte ein Profil anlegen'. |
 |Vorbedingungen |Der Skill wurde gestartet.  |
 |Eingehende Informationen |Eindeutiger Name, Alter, Gewicht, Geschlecht |
-|Ergebnis(se) |Das Profil wird in der Datenbank gespeichert. Der Skill sagt, dass das Profil z.B. ‚Ben‘ gespeichert wurde. |
+|Ergebnis(se) |Das Profil wird in der Datenbank gespeichert. Der Skill sagt, dass das Profil gespeichert wurde. Zum Beispiel 'Das Profil Ben wurde gespeichert'. |
 |Nachbedingungen |Das Profil wurde erfolgreich in der Datenbank gespeichert.|
 |Ablauf |TODO  |
 |Offene Punkte |alles offen |

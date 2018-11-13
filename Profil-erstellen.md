@@ -1,6 +1,6 @@
 | Name| Profil erstellen|
 | --- | --- |
-| Kurzbeschreibung|Der Nutzer teilt dem Skill seinen Namen mit. Sowie Werte die zur Berechnung des Promillewerts wichtig sind (z.B. Gewicht, Alter, Geschlecht). Der Nutzer sagt z.B  ‚Mein Name ist Ben.‘ Alexa antwortet Wie alt bist du?‘ Der Nutzer sagt ‚22‘. Der Ausstausch geht der Skill alle nötigen Informationen hat. |
+| Kurzbeschreibung|Der Nutzer teilt dem Skill seinen Namen mit, als Profilname, sowie Werte die zur Berechnung des Promillewerts wichtig sind (z.B. Gewicht, Alter, Geschlecht). Der Nutzer sagt z.B  ‚Mein Name ist Ben.‘ Alexa antwortet Wie alt bist du?‘ Der Nutzer sagt ‚22‘. Der Ausstausch geht der Skill alle nötigen Informationen hat. |
 |Akteure |User|
 |Auslöser |Der Nutzer sagt dem Skill, dass er ein Profil anlegen möchte. Der Nutzer sagt z.B ‚Ich möchte ein Profil anlegen‘. |
 |Vorbedingungen |Der Skill wurde gestartet.  |

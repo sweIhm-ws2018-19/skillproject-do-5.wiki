@@ -1,4 +1,4 @@
-| Name| MUSTER|
+| Name|MUSTER |
 | --- | --- |
 | Kurzbeschreibung||
 |Akteure ||

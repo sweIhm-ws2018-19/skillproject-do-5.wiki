@@ -2,8 +2,8 @@
 | --- | --- |
 | Kurzbeschreibung|Der Nutzer kann |
 |Akteure |Nutzer|
-|Auslöser ||
-|Vorbedingungen ||
+|Auslöser |Der Nutzer fragt den Skill, |
+|Vorbedingungen |Ein angelegtes Benutzerprofil|
 |Eingehende Informationen ||
 |Ergebnis(se) ||
 |Nachbedingungen ||

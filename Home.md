@@ -8,7 +8,7 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 ## Anwendungsfallbeschreibungen
 [MUSTER](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Muster)
 
-[Einführung](Einf%C3%BChrung) |
+[Einführung](Einführung) |
 [Getränkefakt abfragen]() |
 [Leaderboard abfragen]() |
 [Profil erstellen](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Profil-erstellen) |

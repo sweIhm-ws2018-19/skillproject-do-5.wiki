@@ -17,6 +17,6 @@
 ||4aaaa. Weiter mit 2.|
 ||4aab. Der Benutzer sagt nein|
 ||4aaba. Alexa beendet den Skill|
-|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung so richtig ist|
+|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.2018; Jens Fabry; neu erstellt|
 |Sonstiges, Anmerkungen ||

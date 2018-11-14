@@ -1,7 +1,7 @@
 | Name|Sitzung abfragen|
 | --- | --- |
-| Kurzbeschreibung||
-|Akteure ||
+| Kurzbeschreibung|Der Nutzer kann |
+|Akteure |Nutzer|
 |Auslöser ||
 |Vorbedingungen ||
 |Eingehende Informationen ||

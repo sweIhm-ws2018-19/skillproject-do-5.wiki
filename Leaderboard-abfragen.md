@@ -1,6 +1,6 @@
 | Name|Leaderboard abfragen|
 | --- | --- |
-| Kurzbeschreibung||
+|Kurzbeschreibung|Der User kann Alexa fragen, welcher registrierte Benutzer den höchsten Promillegehalt zu einer von Alexa aufgezeichneten Sitzung hatte.|
 |Akteure ||
 |Auslöser ||
 |Vorbedingungen ||

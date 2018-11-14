@@ -9,16 +9,16 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 [MUSTER](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Muster)
 
 [Einführung](Einführung) |
-[Getränkefakt abfragen]() |
+[Getränkefakt abfragen](Getränkefakt-abfragen) |
 [Leaderboard abfragen]() |
 [Profil erstellen](Profil-erstellen) |
-[Profil auswählen]() |
-[Profil löschen]() |
-[Getränk hinzufügen]() |
+[Profil auswählen](Profil-auswählen) |
+[Profil löschen](Profil-löschen) |
+[Getränk hinzufügen](Getränk-hinzufügen) |
 [Alkoholpegelwarnung]() |
 [Promillewert abfragen]() |
 [Promilleabbau abfragen]() |
-[Sitzung abfragen]()
+[Sitzung abfragen](Sitzung-abfragen)
 ## Fachklassendiagramm
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/sprint%200/Fachklassendiagramm.png)
 

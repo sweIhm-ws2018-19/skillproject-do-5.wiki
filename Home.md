@@ -11,7 +11,7 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 [Einführung](Einführung) |
 [Getränkefakt abfragen]() |
 [Leaderboard abfragen]() |
-[Profil erstellen](Profil erstellen) |
+[Profil erstellen](Profil-erstellen) |
 [Profil auswählen]() |
 [Profil löschen]() |
 [Getränk hinzufügen]() |

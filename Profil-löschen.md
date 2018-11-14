@@ -14,6 +14,7 @@
 ||2aa Alexa sagt, dass das Profil nicht gefunden wurde|
 ||2aaa Alexa frägt, was der Nutzer machen möchte|
 ||2b Das Profil konnte nicht gelöscht werden. Weiter mit 2aaa|
-|Offene Punkte |Soll Alexa bei 2aaa so reagieren?|
+|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
+||Soll Alexa bei 2aaa so reagieren?|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.18 erstellt - Sean|
 |Sonstiges, Anmerkungen ||

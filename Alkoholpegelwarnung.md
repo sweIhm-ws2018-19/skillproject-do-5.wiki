@@ -10,8 +10,8 @@
 |Ablauf |1. Prüfen des Promillewert des Nutzers|
 ||2. Vergleichen des Promillewerts mit dem Promillewarnwert|
 ||3. Der Promillewert ist gleich oder größer als der Promillewarnwert|
-||4. Alexa warnt den Nutzer, dass der Promillewert von ?? überschritten wurde|
+||4. Alexa warnt den Nutzer, dass der Promillewert von (eingegebener Promillewarnwert) überschritten wurde|
 |Alternativen |4a Der Promillewarnwert wurde nicht überschritten.|
-|Offene Punkte |Im Team besprechen|
+|Offene Punkte ||
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |15.11.18 erstellt - Sean|
 |Sonstiges, Anmerkungen |Soll der Promillewert, ab dem die Warnung ausgegeben wird, im Profil gespeichert werden?|

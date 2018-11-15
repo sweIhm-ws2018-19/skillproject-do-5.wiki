@@ -14,4 +14,4 @@
 ||3aa Zurück zu 2.|
 |Offene Punkte |alles offen |
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |13.11.18 erstellt - Sean |
-|Sonstiges, Anmerkungen |keine|
+|Sonstiges, Anmerkungen |Eventuell einen Warnwert für jedes Profil individuell speichern|

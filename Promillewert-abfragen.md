@@ -13,6 +13,6 @@
 ||4. Alexa gibt dem Benutzer anhand der eingegebenen alkoholischen Getränke und der vergangenen Zeit, wie viel Promille er noch im Blut hat.|
 |Alternativen|2a. Alexa sagt, dass noch kein Benutzer angelegt wurde und bittet den Benutzer, zuerst ein Profil anzulegen.|
 ||4a. Alexa sagt, dass der Benutzer in der Datenbank nicht gefunden wurde und bittet den Benutzer den Namen zu wiederholen oder "Abbrechen" zu sagen, um das Programm zu beenden.|
-|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
+|Offene Punkte ||
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |15.11.2018; Jens Fabry; neu erstellt|
 |Sonstiges, Anmerkungen ||

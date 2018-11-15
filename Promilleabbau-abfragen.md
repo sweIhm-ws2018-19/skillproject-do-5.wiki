@@ -13,6 +13,6 @@
 ||4. Alexa berechnet anhand der eingegebenen Daten des Profils, der gespeicherten Getränke und der vergangenen Zeit, bis wann der Promillegehalt im Blut voraussichtlich abgebaut ist.|
 |Alternativen |4a. Alexa sagt, dass sie den Profilnamen nicht verstanden hat oder es kein gespeichertes Profil zum Namen gibt, und bittet um eine Wiederholung der Eingabe (weiter mit 3.).|
 ||4b. Alexa sagt, dass das angegebene Profil nüchtern ist, da aktuell keine alkoholischen Getränke vom ausgewählten Profil getrunken wurden oder dieses schon abgebaut sind.|
-|Offene Punkte |Review|
+|Offene Punkte ||
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |15.11.2018; Jens Fabry; neu erstellt|
 |Sonstiges, Anmerkungen ||

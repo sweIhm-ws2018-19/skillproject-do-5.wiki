@@ -1,6 +1,6 @@
 | Name|Getränk hinzufügen |
 | --- | --- |
-| Kurzbeschreibung|Der Nutzer möchte Alexa mitteilen, dass er ein alkoholisches Getränk getrunken hat. Er sagt z.B. 'Ich möchte ein Bier hinzufügen' oder 'Ich habe ein Glaswein getrunken'. Alexa sagt, wenn sie das Getränk nicht erkannt hat.Sie sagt z.B. 'Zu deinem Getränk sind leider keine Werte gespeichert.' Ansonsten verwendet Alexa den Anwendungsfall 'Profil auswählen'. Nachdem ein Profil erfolgreich ausgewählt wurde bestätigt Alexa das gespeicherte Getränk. Sie sagt z.B. 'Ein Bier wurde zu Bens Sitzung hinzugefügt'.|
+| Kurzbeschreibung|Der Nutzer möchte Alexa mitteilen, dass er ein alkoholisches Getränk getrunken hat. Er sagt z.B. 'Ich möchte ein Bier hinzufügen' oder 'Ich habe ein Glas Wein getrunken'. Alexa sagt, wenn sie das Getränk nicht erkannt hat. Sie sagt z.B. 'Zu deinem Getränk sind leider keine Werte gespeichert.' Ansonsten verwendet Alexa den Anwendungsfall 'Profil auswählen'. Nachdem ein Profil erfolgreich ausgewählt wurde bestätigt Alexa das gespeicherte Getränk. Sie sagt z.B. 'Ein Bier wurde zu Bens Sitzung hinzugefügt'.|
 |Akteure |Nutzer|
 |Auslöser ||
 |Vorbedingungen |Es gibt mindestens ein Profil|

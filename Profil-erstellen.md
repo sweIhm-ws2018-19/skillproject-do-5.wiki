@@ -16,6 +16,6 @@
 ||2aa Zurück zu 2.|
 ||2b,3a,4a Alexa hat die Eingabe nicht verstanden. Aufforderung der erneuten Eingabe|
 ||2c,3b,4b Zurück zu 3,5,7|
-|Offene Punkte |Review |
+|Offene Punkte ||
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |13.11.18 erstellt - Sean |
 |Sonstiges, Anmerkungen |Eventuell einen Warnwert für jedes Profil individuell speichern|

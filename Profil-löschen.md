@@ -17,4 +17,4 @@
 |Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
 ||Soll Alexa bei 2aaa so reagieren?|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.18 erstellt - Sean|
-|Sonstiges, Anmerkungen ||
+|Sonstiges, Anmerkungen |Jens: Eventuell Aufruf "Profil löschen" und mit Rückfrage von Alexa, welches Profil gelöscht werden soll.|

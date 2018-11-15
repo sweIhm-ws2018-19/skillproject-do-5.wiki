@@ -11,11 +11,11 @@
 ||2. Alexa frägt mit dem Anwendungsfall 'Profil auswählen' nach dem Namen.|
 ||3. Das Getränk wird der Sitzung des Profils hinzugefügt|
 ||4. Alexa sagt, dass das Getränk zu der Sitzung hinzugefügt wurde|
-|Alternativen |1a Alexa sagt, das erst ein Profil angelegt werden muss|
-||2a Alexa sagt,dass das Getränk konnte nicht zugeordnet werden konnte|
-||2aa  
-|||
-|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
+|Alternativen |2a Alexa sagt, das erst ein Profil angelegt werden muss|
+||3a Alexa sagt,dass das Getränk nicht zugeordnet werden konnte|
+||3aa |
+||3c Abbruch weil 'Profil auswählen' nicht geklappt hat|
+|Offene Punkte |Im Team besprechen. Reihenfolge klären|
 ||Sollen mehrere Getränke hinzufügen möglich sein. Vermutlich eher in einer extra Anwendung?|
-|Änderungshistorie(Wann? Wer? Neuer Status. Was?) ||
+|Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.18 erstellt - Sean|
 |Sonstiges, Anmerkungen |Eventuell Promillewert gleich ausgeben?|

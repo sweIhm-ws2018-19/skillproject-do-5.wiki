@@ -7,11 +7,19 @@
 |Eingehende Informationen |Eindeutiger Name, Alter, Gewicht, Geschlecht |
 |Ergebnis(se) |Das Profil wird in der Datenbank gespeichert. Der Skill sagt, dass das Profil gespeichert wurde. Zum Beispiel 'Das Profil Ben wurde gespeichert'. |
 |Nachbedingungen |Das Profil wurde erfolgreich in der Datenbank gespeichert.|
-|Ablauf |1. Äußerung analysieren|
-||2. Überprüfen ob es ein gleichnamiges Profil bereits gibt 
-||3. |
-|Alternativen |3a Es gibt den Profilnamen bereits. Auffordern den Namen eindeutig zu spezifizieren 
-||3aa Zurück zu 2.|
+|Ablauf |1. Überprüfen ob es ein gleichnamiges Profil bereits gibt|
+||2. Alexa frägt, wie der Nutzer heißt|
+||3. Alexa bestätigt die Eingabe|
+||4. Alexa frägt, wie alt der Nutzer ist|
+||5. Alexa bestätigt die Eingabe|
+||6. Alexa frägt den Nutzer nach dem Gewicht|
+||7. Alexa bestätigt die Eingabe|
+||8. Alexa sagt, dass das Profil angelegt wurde|
+|Alternativen |2a Es gibt den Profilnamen bereits. Auffordern den Namen eindeutig zu spezifizieren 
+||2aa Zurück zu 2.|
+||2b,4a,6a Alexa hat die Eingabe nicht verstanden. Aufforderung der erneuten Eingabe|
+||2c,4b,6b Zurück zu 3,5,7|
+
 |Offene Punkte |alles offen |
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |13.11.18 erstellt - Sean |
 |Sonstiges, Anmerkungen |Eventuell einen Warnwert für jedes Profil individuell speichern|

@@ -1,6 +1,6 @@
 | Name|Getränkefakt abfragen|
 | --- | --- |
-| Kurzbeschreibung|Der Nutzer möchte ein Fakt über ein alkoholisches Getränk wissen. Er fragt z.B. "Alexa, erzähle mir einen Getränkefakt"|
+| Kurzbeschreibung|Der Nutzer möchte einen Fakt über ein alkoholisches Getränk wissen. Er fragt z.B. "Alexa, erzähle mir einen Getränkefakt."|
 |Akteure |Nutzer|
 |Auslöser |Der Nutzer sagt, dass er einen Fakt über ein alkoholisches Getränk wissen will|
 |Vorbedingungen |keine|
@@ -17,6 +17,6 @@
 ||4aaaa. Weiter mit 2.|
 ||4aab. Der Benutzer sagt nein|
 ||4aaba. Alexa beendet den Skill|
-|Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
+|Offene Punkte ||
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.2018; Jens Fabry; neu erstellt|
 |Sonstiges, Anmerkungen ||

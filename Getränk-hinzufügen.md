@@ -2,7 +2,7 @@
 | --- | --- |
 | Kurzbeschreibung|Der Nutzer möchte Alexa mitteilen, dass er ein alkoholisches Getränk getrunken hat. Er sagt z.B. 'Ich möchte ein Bier hinzufügen' oder 'Ich habe ein Glas Wein getrunken'. Alexa sagt, wenn sie das Getränk nicht erkannt hat. Sie sagt z.B. 'Zu deinem Getränk sind leider keine Werte gespeichert.' Ansonsten verwendet Alexa den Anwendungsfall 'Profil auswählen'. Nachdem ein Profil erfolgreich ausgewählt wurde bestätigt Alexa das gespeicherte Getränk. Sie sagt z.B. 'Ein Bier wurde zu Bens Sitzung hinzugefügt'.|
 |Akteure |Nutzer|
-|Auslöser ||
+|Auslöser|Der Nutzer gibt an, dass er ein Getränk hinzufügen möchte|
 |Vorbedingungen |Es gibt mindestens ein Profil|
 |Eingehende Informationen |Das Getränk|
 |Ergebnis(se) |Das Getränk wurde gespeichert oder nicht.|
@@ -19,3 +19,4 @@
 ||Sollen mehrere Getränke hinzufügen möglich sein. Vermutlich eher in einer extra Anwendung?|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.18 erstellt - Sean|
 |Sonstiges, Anmerkungen |Eventuell Promillewert gleich ausgeben?|
+||Eventuell Skillaufruf und Eingabe des Getränks in 2 getrennten Schritten erledigen.|

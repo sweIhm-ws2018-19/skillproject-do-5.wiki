@@ -18,5 +18,6 @@
 |Offene Punkte |Im Team besprechen. Reihenfolge klären|
 ||Sollen mehrere Getränke hinzufügen möglich sein. Vermutlich eher in einer extra Anwendung?|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.18 erstellt - Sean|
+||15.11.18 Review: Anmerkung und Auslöser ergänzt - Jens|
 |Sonstiges, Anmerkungen |Eventuell Promillewert gleich ausgeben?|
 ||Eventuell Skillaufruf und Eingabe des Getränks in 2 getrennten Schritten erledigen.|

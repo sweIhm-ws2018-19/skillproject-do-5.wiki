@@ -11,8 +11,10 @@
 ||2. Alexa fragt den Nutzer nach dem Datum der Sitzung, die er erfahren will.|
 ||3. Der Nutzer gibt das Datum ein.|
 ||4. Alexa bestätigt die Datumseingabe und fragt den Nutzer nach dem Namen der Person, dessen Sitzung der Nutzer einsehen will.|
-||5. Der Nutzer gibt den Namen der Person an, deren Sitzung|
-|Alternativen ||
+||5. Der Nutzer gibt den Namen des Profils an, zu dessen Sitzung er erfahren möchte, was diese Person getrunken hat.|
+||6. Alexa gibt nochmal das Datum und den Namen der Person aus und sagt anschließend, was diese Person alles getrunken hat.|
+|Alternativen |4a. Alexa sagt, dass das eingegebene Datum ungültig ist und bittet um eine wiederholte Datumseingabe (weiter mit 3.)|
+||4b. Alexa sagt, dass es keine Sitzung zum eingegebenen Datum aufgezeichnet hat und bittet um eine wiederholte Datumseingabe (weiter mit 3.)|
 |Offene Punkte |Im Team besprechen, ob die Skillbeschreibung treffend und vollständig ist|
 |Änderungshistorie(Wann? Wer? Neuer Status. Was?) |14.11.2018; Jens Fabry; neu erstellt|
 |Sonstiges, Anmerkungen ||

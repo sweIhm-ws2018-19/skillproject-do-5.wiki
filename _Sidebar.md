@@ -1,6 +1,6 @@
 ## Alexa Skill Promillerechner
 * [Projekt](https://github.com/sweIhm-ws2018-19/skillproject-do-5/projects/1)
-* [Systemidee](/wiki#Systemidee)
+* [Systemidee](skillproject-do-5/wiki#Systemidee)
 * [Skill-Prototyp](#Skillprototyp)
 * [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 * [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)

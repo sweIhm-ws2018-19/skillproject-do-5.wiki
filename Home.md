@@ -7,6 +7,7 @@
 Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Getränken des Nutzers, der Promillewert des Nutzers berechnet werden kann. Dazu wird ein Profilsystem verwendet, bei dem der Nutzer entweder ein bereits vorhandenes Profil auswählt, oder ein neues hinzufügt. Was während einer Sitzung getrunken wurde, gibt der Nutzer entweder gesammelt oder einzeln an Alexa weiter. Aus diesen Daten berechnet Alexa den Promillewert, welcher vom Nutzer nach Wunsch abgefragt werden kann. Die Sitzungen werden gespeichert und können jederzeit wieder Abgefragt werden. Zusätzlich sind noch Nebenfunktionen geplant wie eine Alkoholpegelwarnung, Getränkefakten, Abbauabfrage und Leaderboards.
 ## Sprints
 * [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Sprint-1)
+* [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Sprint-2)
 ## Skillprototyp
 [Getstoryline](https://getstoryline.com/shared/projects/49c114f283e6027a6870f061a4b14bceabe540fc)
 ## Anwendungsfalldiagramm

@@ -7,3 +7,5 @@ Man kann nun erstellte Nutzer aus der Datenbank löschen. Zusätzlich kann ein a
 ## UML-Diagramme
 #### Profil löschen
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%201/erstelleProfil.jpg)
+#### Drink hinzufügen
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-5/master/Sprint%202/AddDrink2.png)

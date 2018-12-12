@@ -8,4 +8,4 @@ Man kann nun erstellte Nutzer aus der Datenbank löschen. Zusätzlich kann ein a
 #### Profil löschen
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/sprint%202/Profillöschen.png)
 #### Drink hinzufügen
-![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-5/master/sprint%202/AddDrink2.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%202/AddDrink2.png)

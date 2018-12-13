@@ -8,6 +8,7 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 ## Sprints
 * [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Sprint-1)
 * [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Sprint-2)
+* [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-do-5/wiki/Sprint-3)
 ## Skillprototyp
 [Getstoryline](https://getstoryline.com/shared/projects/49c114f283e6027a6870f061a4b14bceabe540fc)
 ## Anwendungsfalldiagramm

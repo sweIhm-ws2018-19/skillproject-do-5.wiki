@@ -6,5 +6,5 @@ Das Ziel dieses Sprints ist es, dass der Nutzer nun seinen Promillewert und den 
 - Promillewert abfragen
 - Getränkefakten
 ## UML-Diagramme
--Sequenzdiagramm Promilleabbau
+* Sequenzdiagramm Promilleabbau
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%203/Sequenz%20Promilledeplept.jpg)

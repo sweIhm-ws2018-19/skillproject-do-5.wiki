@@ -16,6 +16,6 @@ Der Alexaskill "Promillerechner" soll ermöglichen, dass aus den konsumierten Ge
 ## Anwendungsfallbeschreibungen
 [Anwendungsfallbeschreibungen](Anwendungsfallbeschreibungen) 
 ## Fachklassendiagramm
-![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/sprint%200/Fachklassendiagramm.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%203/classDiagrammPromille.jpg)
 
 ---

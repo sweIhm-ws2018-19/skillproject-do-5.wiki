@@ -23,4 +23,5 @@ Das Ziel dieses Sprints ist es, dass der Nutzer nun seinen Promillewert und den 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%203/Aktivitaetsdiagramm%20-%20alkoholpegelwarnung.jpg)
 
 * Sequenzdiagramm Getränkefakt
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-5/blob/master/Sprint%203/Sequenzdiagramm%20Getr%C3%A4nkefakt.jpg)
